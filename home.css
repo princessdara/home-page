@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: rgb(8, 44, 8);
+}
+
+body{
+    background-image: url("background.jpg");
+    background-attachment: fixed;
+}
+
+
+.header{
+    display: flex;
+    background-color: whitesmoke;
+    font-size: smaller;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    padding: 1%;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    align-items: center;
+    z-index: 99;
+}
+
+.header p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 17px;
+    user-select: none;
+    margin-left: 20px;
+}
+
+nav a{
+    position: relative;
+    text-decoration: none;
+    margin-right:100px;
+}
+
+nav a::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 2px;
+    background: lightsalmon;
+    border-radius: 5px;
+}
+
+.header button{
+    width: 130px;
+    height: 50px;
+    background: rgb(0, 78, 0);
+    border: 2px solid #fff;
+    outline: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.1em;
+    color: #fff;
+}
+.meal{
+    margin-top: 140px;
+    text-align: center;
+}
+h1{
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-bottom: 10px;
+}
+h4{
+    font-size: 14px;
+    padding-bottom: 10px;
+    color: rgb(50, 104, 50);
+}
+.butt{
+      width: 140px;
+    height: 40px;
+    background: rgb(10, 59, 10);
+    border: 2px solid #fff;
+    outline: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.1em;
+    color: #fff;
+    font-size: 15px;
+    margin-top: 20px;
+    
+}
+.image{
+    width: 80%;
+    height: 500px; 
+    margin-top: 60px;
+    margin-left: 10%;
+    border: 8px solid whitesmoke;
+    box-sizing: border-box;
+    border-radius:10px ;
+    
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+#get{
+    text-align: center;
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.food{
+    margin-top: 50px;
+    
+}
+.three{
+    margin-top: 25px;
+    display: flex;
+    width: 80%;
+    justify-content: space-around;
+    border: 1px solid whitesmoke;
+    margin-left: 130px;
+    padding: 3%;
+    margin-right: 30px;
+}
+
+p{
+  font-size: 15px;  
+  margin-top: 10px;
+}
+h5{
+    font-size: 25px;
+}
+.three i{
+    background-color: white;
+    padding: 13px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+.down{
+    display: flex;
+    margin-top: 100px;
+    gap: 50px;
+}
+.bult{
+    margin-left: 130px;
+    margin-top: 120px;
+    
+}
+.immage{
+    width: 80%;
+   
+}
+ .immage img{
+    width: 80%;
+    border-radius: 20px;
+ }
+ .bult h3{
+    font-size: 37px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 20px;
+ }
+ .bult p{
+    margin-bottom: 20px;
+ }
+.for{
+    background-color: rgb(219, 219, 226);
+    margin-top: 10%;
+    border: 1px solid none;
+    width: 80%;
+    margin-left: 10%;
+    padding: 5%;
+    border-radius: 10px;
+
+}
+.for h2{
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.for h3{
+    text-align: center;
+    margin-bottom: 10px;
+}
+#butt{
+     width: 140px;
+    height: 40px;
+    background: rgb(25, 70, 25);
+    border: 2px solid #fff;
+    outline: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.1em;
+    color: #fff;
+    font-size: 15px;
+    margin-top: 20px;
+    margin-left: 45%;
+}
